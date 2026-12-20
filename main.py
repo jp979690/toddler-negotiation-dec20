@@ -13,6 +13,13 @@ assert "\n" not in TEXT
 NEGOTIATION_GATE = 120
 assert len(TEXT) < NEGOTIATION_GATE
 
+# Second revision, same morning: the voice stays small and plain,
+# no grown-up vocabulary, because the comedy is a three-year-old
+# closing a deal like a salesperson who has never once delivered.
+# One more story is the price; instant sleep is the fantasy.
+WORDS = TEXT.split()
+assert 10 <= len(WORDS) <= 22
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
